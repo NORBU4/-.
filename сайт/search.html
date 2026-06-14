@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+   <meta charset="UTF-8">
+   <title>Доступные локации | Праздник в каждый дом</title>
+   
+   <!-- Ссылка на стили -->
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+   <div class="container">
+        <div class="logo"><a href="index.html">Праздник в каждый дом</a></div>
+        <nav class="nav">
+            <a href="index.html">Главная</a>
+            <a href="search.html">Локации</a>
+            <a href="#">Контакты</a>
+        </nav>
+   </div>
+</header>
+
+<main class="container">
+   <h1 style="text-align:center; margin-top:40px;">Доступные площадки для вашего праздника</h1>
+   
+   <div class="card-grid">
+      <div class="card location-card">
+         <img src="images/location1.jpg" alt="Детский центр «Сказка»">
+         <div class="card-content">
+            <h3>Детский центр «Сказка»</h3>
+            <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Ленина, д. 15</p>
+            <p><strong>Свободных зон:</strong> <span style="color:#ff6600;">3 из 5</span></p>
+            <!-- Ссылка на страницу выбора зоны -->
+            <a href="seat.html?loc=skazka&date=2026-06-15" class="btn btn-primary">Выбрать зону →</a>
+         </div>
+      </div>
+      <div class="card location-card">
+         <img src="images/location2.jpg" alt="Парк приключений «Джунгли»">
+         <div class="card-content">
+            <h3>Парк приключений «Джунгли»</h3>
+            <p><i class="fas fa-map-marker-alt"></i> г. Санкт-Петербург, пр-т Мира, д. 88</p>
+            <p><strong>Свободных зон:</strong> <span style="color:#ff6600;">1 из 4</span></p>
+            <!-- Ссылка на страницу выбора зоны -->
+            <a href="seat.html?loc=jungle&date=2026-06-15" class="btn btn-primary">Выбрать зону →</a>
+         </div>
+      </div>
+   </div>
+</main>
+
+<footer class="footer">
+   <div class="container">
+        <p>Телефон поддержки:<br>8 (800) 222-35-35</p>
+   </div>
+</footer>
+</body>
+</html>
